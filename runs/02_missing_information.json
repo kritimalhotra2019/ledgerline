@@ -1,0 +1,26 @@
+{
+  "supplier_name": "Brightside Cleaning Co.",
+  "invoice_number": null,
+  "invoice_date": null,
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Monthly office cleaning, 1 month at $640.00",
+      "quantity": null,
+      "unit_price": null,
+      "line_total": "640.00"
+    },
+    {
+      "description": "Window cleaning (one visit)",
+      "quantity": null,
+      "unit_price": null,
+      "line_total": "180.00"
+    }
+  ],
+  "subtotal": "820.00",
+  "tax": null,
+  "total": "820.00",
+  "confidence": 0.95,
+  "needs_human_review": true,
+  "review_reason": "Missing in the email: invoice_number, invoice_date, tax. Model note: Invoice number is missing as stated in the email; invoice_date is not provided."
+}

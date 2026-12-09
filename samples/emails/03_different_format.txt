@@ -1,0 +1,27 @@
+X-Ledgerline-Sample: SYNTHETIC TEST DATA - fictional supplier, not a real invoice
+From: office.manager@client.example
+To: ap@client.example
+Subject: Fwd: RE-88213
+
+Forwarding this for payment. Thanks.
+
+---------- Forwarded message ----------
+From: billing@kessler-werkzeugbau.example
+Subject: RE-88213
+
+KESSLER WERKZEUGBAU GMBH // BILLING DOCUMENT
+
+DOC NO ........ RE-88213
+ISSUED ........ 03/11/2026 (DD/MM/YYYY)
+DUE ........... 03/12/2026 (DD/MM/YYYY)
+AMOUNTS IN .... EUR
+
+| # | ITEM                    | QTY | EACH   | AMOUNT |
+|---|-------------------------|-----|--------|--------|
+| 1 | Carbide end mill 10 mm  | 12  | 38.40  | 460.80 |
+| 2 | Tool holder ER32        | 3   | 115.00 | 345.00 |
+| 3 | Shipping                | 1   | 29.90  | 29.90  |
+
+NET ........... 835.70
+VAT 19% ....... 158.78
+GROSS ......... 994.48

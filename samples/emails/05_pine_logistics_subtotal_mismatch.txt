@@ -1,0 +1,25 @@
+X-Ledgerline-Sample: SYNTHETIC TEST DATA - fictional supplier, not a real invoice. The subtotal mismatch is deliberate.
+From: billing@pine-logistics.example
+To: ap@client.example
+Subject: Pine Logistics invoice PL-7781
+
+Hello,
+
+Here is our invoice for the December shipment.
+
+Supplier: Pine Logistics
+Invoice number: PL-7781
+Invoice date: December 1, 2026
+All amounts in USD.
+
+Description                      Qty   Unit price   Line total
+Freight, Chicago to Dallas         1       900.00       900.00
+Warehouse handling                 2       150.00       300.00
+
+Subtotal:     1,250.00
+Tax (10%):      125.00
+Total:        1,375.00
+
+Please pay within 15 days.
+
+Pine Logistics Billing

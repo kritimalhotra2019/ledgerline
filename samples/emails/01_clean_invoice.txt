@@ -1,0 +1,27 @@
+X-Ledgerline-Sample: SYNTHETIC TEST DATA - fictional supplier, not a real invoice
+From: accounts@harbour-office.example
+To: ap@client.example
+Subject: Invoice INV-2026-0412 from Harbour Office Supplies Ltd
+
+Dear Accounts Payable,
+
+Please find below our invoice for your November order.
+
+Supplier: Harbour Office Supplies Ltd
+Invoice number: INV-2026-0412
+Invoice date: 18 November 2026
+Currency: GBP
+
+Description               Qty   Unit price   Line total
+A4 copier paper (box)      20        24.50       490.00
+Black toner cartridge       4        62.00       248.00
+Desk organiser             10         8.75        87.50
+
+Subtotal:       825.50
+VAT (20%):      165.10
+Total due:      990.60
+
+Payment terms: 30 days.
+
+Kind regards,
+Harbour Office Supplies Ltd

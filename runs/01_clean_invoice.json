@@ -1,0 +1,32 @@
+{
+  "supplier_name": "Harbour Office Supplies Ltd",
+  "invoice_number": "INV-2026-0412",
+  "invoice_date": "2026-11-18",
+  "currency": "GBP",
+  "line_items": [
+    {
+      "description": "A4 copier paper (box)",
+      "quantity": "20",
+      "unit_price": "24.50",
+      "line_total": "490.00"
+    },
+    {
+      "description": "Black toner cartridge",
+      "quantity": "4",
+      "unit_price": "62.00",
+      "line_total": "248.00"
+    },
+    {
+      "description": "Desk organiser",
+      "quantity": "10",
+      "unit_price": "8.75",
+      "line_total": "87.50"
+    }
+  ],
+  "subtotal": "825.50",
+  "tax": "165.10",
+  "total": "990.60",
+  "confidence": 1.0,
+  "needs_human_review": false,
+  "review_reason": null
+}

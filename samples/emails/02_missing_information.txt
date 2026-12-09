@@ -1,0 +1,20 @@
+X-Ledgerline-Sample: SYNTHETIC TEST DATA - fictional supplier, not a real invoice
+From: dana@brightside-cleaning.example
+To: ap@client.example
+Subject: Cleaning - amount due
+
+Hi,
+
+Sorry, our billing system is down, so I am sending this by hand. I will send
+the invoice number when the system is back.
+
+This is for last month's work at your office:
+
+- Monthly office cleaning, 1 month at $640.00 = $640.00
+- Window cleaning (one visit): $180.00
+
+Total due: $820.00
+
+Thanks,
+Dana
+Brightside Cleaning Co.

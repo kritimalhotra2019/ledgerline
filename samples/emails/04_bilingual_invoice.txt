@@ -1,0 +1,23 @@
+X-Ledgerline-Sample: SYNTHETIC TEST DATA - fictional supplier, not a real invoice
+From: facturacion@suministros-norte.example
+To: ap@client.example
+Subject: Factura / Invoice F-20931
+
+Estimado cliente / Dear customer,
+
+Adjuntamos los datos de su factura. / Please find your invoice details below.
+
+Proveedor / Supplier: Suministros Industriales del Norte S.A. de C.V.
+Factura No. / Invoice No.: F-20931
+Fecha / Date: 27 de noviembre de 2026 / November 27, 2026
+Moneda / Currency: MXN (pesos mexicanos / Mexican pesos)
+
+Concepto / Description                    Cant. / Qty   P. unitario / Unit price   Importe / Amount
+Guantes de seguridad / Safety gloves              200                    45.00           9,000.00
+Cascos de proteccion / Hard hats                   30                   100.00           3,000.00
+
+Subtotal:                 $12,000.00
+IVA (16%) / VAT (16%):     $1,920.00
+Total a pagar / Total due: $13,920.00
+
+Gracias por su preferencia. / Thank you for your business.

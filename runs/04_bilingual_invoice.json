@@ -1,0 +1,26 @@
+{
+  "supplier_name": "Suministros Industriales del Norte S.A. de C.V.",
+  "invoice_number": "F-20931",
+  "invoice_date": "2026-11-27",
+  "currency": "MXN",
+  "line_items": [
+    {
+      "description": "Guantes de seguridad / Safety gloves",
+      "quantity": "200",
+      "unit_price": "45.00",
+      "line_total": "9000.00"
+    },
+    {
+      "description": "Cascos de proteccion / Hard hats",
+      "quantity": "30",
+      "unit_price": "100.00",
+      "line_total": "3000.00"
+    }
+  ],
+  "subtotal": "12000.00",
+  "tax": "1920.00",
+  "total": "13920.00",
+  "confidence": 1.0,
+  "needs_human_review": false,
+  "review_reason": null
+}

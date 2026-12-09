@@ -1,0 +1,26 @@
+{
+  "supplier_name": "Pine Logistics",
+  "invoice_number": "PL-7781",
+  "invoice_date": "2026-12-01",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Freight, Chicago to Dallas",
+      "quantity": "1",
+      "unit_price": "900.00",
+      "line_total": "900.00"
+    },
+    {
+      "description": "Warehouse handling",
+      "quantity": "2",
+      "unit_price": "150.00",
+      "line_total": "300.00"
+    }
+  ],
+  "subtotal": "1250.00",
+  "tax": "125.00",
+  "total": "1375.00",
+  "confidence": 1.0,
+  "needs_human_review": true,
+  "review_reason": "The line items sum to 1,200.00 but the stated subtotal is 1,250.00."
+}
